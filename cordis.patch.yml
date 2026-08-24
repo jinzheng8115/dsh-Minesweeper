@@ -1,0 +1,8 @@
+# dsh-minesweeper 的组合层：把插件插入宿主配置树。
+# 作为 bundle 安装时（dsh plugin add），name 按包名解析；
+# 本地开发时请改用 examples/dev.overlay.yml 的绝对路径形式。
+- insert:
+    - id: minesweeper
+      name: dsh-minesweeper
+      config:
+        defaultDifficulty: beginner

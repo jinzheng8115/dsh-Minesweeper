@@ -1,0 +1,8 @@
+# 本地开发 overlay：以绝对路径把本插件插入 harness 配置树（无需打包安装）。
+# 在 deepseek-harness 仓库根目录运行：
+#   pnpm dsh web --patch /Volumes/Code/Coding/DSH/dsh-Minesweeper/examples/dev.overlay.yml
+- insert:
+    - id: minesweeper-agent
+      name: '/Volumes/Code/Coding/DSH/dsh-Minesweeper/src/index.ts'
+      config:
+        defaultDifficulty: intermediate
