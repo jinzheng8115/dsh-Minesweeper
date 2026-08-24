@@ -2,8 +2,6 @@
 
 DeepSeek Harness 扫雷插件 —— **agent 与人类同棋盘对战**。
 
-游戏内核移植自 [Retro Minesweeper](/Volumes/Code/Coding/Minesweeper)（`src/game/` 纯逻辑层，零改动复用其规则：首击安全区、泛起式展开、快翻、旗数上限），去 React 化后跑在 Node 里；复古 3D 界面与 Electron 壳保留在原项目，两边共享同一套规则内核。
-
 ## 两种玩法（同一张棋盘）
 
 - **Agent**：模型通过 `minesweeper_*` 工具经真实工具流水线落子
